@@ -1,1 +1,2 @@
 
+applyTo: "app/models/**/*.rb"
